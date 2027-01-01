@@ -1,0 +1,49 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91555",
+  "models": [
+    "OpenAI GPT-6 via Codex"
+  ],
+  "harness": "Codex",
+  "started": "2027-01-01T04:16:51Z",
+  "ended": "2027-01-01T04:24:03Z",
+  "events": 65,
+  "events_with_time": 65,
+  "complete": false,
+  "omitted": [
+    "Selected original outward messages, tool calls and results for PC-91555, including the two prior proofs, the relaxation, endpoint, diffusion and inversion drafts, coefficient searches, reviews and finite checks. Other projects, user messages, account data, internal data, agent coordination, idle periods and publication tasks are excluded. No missing events are reconstructed.",
+    "Excerpts limit third-party text and repeated output. Some tools returned shortened output. Web results retain short pointers or titles. The symbolic probe, closing and transfer drafts and step example were recovered from interrupted or unsuccessful calls. Recovery steps are omitted. See proof.md for the final account. Calls may use session-local helpers. Source files in this repository are the runnable versions. Line endings normalized. UTC timestamps retained to the second.",
+    "Job identifiers and private directories are removed or replaced with aliases. The source counts and hashes below describe the redacted streams only, recoverable as the UTF-8 lines of session.jsonl for each agent including LF. The private multi-project originals are excluded."
+  ],
+  "removed": {
+    "excerpt": 4,
+    "library directory": 1,
+    "workdir": 1,
+    "directory": 9,
+    "path": 1
+  },
+  "unreadable_lines": 0,
+  "kind": "session",
+  "sources": [
+    {
+      "file": "agent-1.jsonl",
+      "sha256": "9de12ba4af10eae393d03120f389117de693d9507f6f6e8b1810c9d93dc3e881",
+      "records": 17
+    },
+    {
+      "file": "agent-2.jsonl",
+      "sha256": "1b4399e7b4141e23a8abcc4b244a2d036a45f56635d5784fa408b7a9aceb9e62",
+      "records": 8
+    },
+    {
+      "file": "agent-3.jsonl",
+      "sha256": "53e5670e9c86293e83302266ba348da0e36c63c49b3c303bf571a59f92869630",
+      "records": 15
+    },
+    {
+      "file": "main.jsonl",
+      "sha256": "501f6ffed30662ddb2217a176d2ee3beceb9c9f82f6dd82c9225e0b835165661",
+      "records": 25
+    }
+  ]
+}

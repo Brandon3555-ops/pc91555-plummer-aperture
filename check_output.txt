@@ -1,0 +1,5 @@
+Certified strict step inequalities on 758 intervals including splits.
+Certified limiting central budget above 4.37.
+Verified moving-edge identities on 465 rational pairs.
+Illustrative coefficient at budget 4.37: 0.060849710
+Finite checks only. Convergence is proved in the written argument.
